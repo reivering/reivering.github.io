@@ -23,13 +23,13 @@ const LYRICS = [
 ];
 
 const FEATURES = [
-  { title: "Offline downloads", text: "Save songs to your device and play them with no signal.", icon: <path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14" /> },
+  { title: "Your own files", text: "Play your MP3, FLAC and more. They stay on your device.", icon: <path d="M4 7h6l2 2h8v10H4z" /> },
+  { title: "Offline listening", text: "Keep songs on your device and play them with no signal.", icon: <path d="M12 3v12m0 0-4-4m4 4 4-4M5 21h14" /> },
   { title: "Synced lyrics", text: "Line-by-line lyrics that follow the music.", icon: <path d="M4 6h16M4 12h10M4 18h13" /> },
   { title: "Song credits", text: "Writers and producers for every track.", icon: <><circle cx="12" cy="8" r="3.5" /><path d="M5 20c1.2-3.5 4-5 7-5s5.8 1.5 7 5" /></> },
-  { title: "Playlist import", text: "Paste a Spotify or YouTube link and bring it over.", icon: <path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" /> },
-  { title: "Local files", text: "Add your own MP3, FLAC and more. They stay on your device.", icon: <path d="M4 7h6l2 2h8v10H4z" /> },
+  { title: "Playlist import", text: "Bring your playlists over from other apps with a link.", icon: <path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" /> },
   { title: "Lock-screen controls", text: "Play, pause and skip from your notification or lock screen.", icon: <><rect x="6" y="3" width="12" height="18" rx="2.5" /><path d="M10 10v4l3.5-2z" /></> },
-  { title: "Best-quality audio", text: "Always the highest bitrate available for each song.", icon: <path d="M4 18V6m4 12V9m4 9V4m4 14v-7m4 7v-4" /> },
+  { title: "Private by design", text: "Your account and library live on your server, not ours.", icon: <><rect x="5" y="11" width="14" height="10" rx="2" /><path d="M8 11V8a4 4 0 0 1 8 0v3" /></> },
   { title: "Accounts for everyone", text: "Friends and family get their own library on your server.", icon: <><circle cx="9" cy="9" r="3" /><circle cx="17" cy="10" r="2.5" /><path d="M3 19c.8-3 3.2-4.5 6-4.5s5.2 1.5 6 4.5M15 15c2.5-.3 4.8.8 6 3.5" /></> },
 ];
 
@@ -72,8 +72,8 @@ export default function Home() {
           <div className="split">
             <div className="r">
               <p className="eyebrow">Search &amp; play</p>
-              <h2>Type a name.<br />It just plays.</h2>
-              <p className="lead">Search any song, album or artist and tap. Grom fetches the best-quality audio and starts it in a moment, and it gets the songs you can see ready before you even tap.</p>
+              <h2>Find it fast.<br />Play it instantly.</h2>
+              <p className="lead">Search albums, artists and playlists and tap to play. Grom gets what&apos;s on screen ready before you tap, so playback starts the moment you do.</p>
             </div>
             <div className="panel r" aria-hidden="true">
               <div className="search">
@@ -109,7 +109,7 @@ export default function Home() {
           <div className="center r">
             <p className="eyebrow">Everything included</p>
             <h2>Built for listening.<br />Nothing else.</h2>
-            <p className="lead">No ads, no tracking, no subscription. Just your library, the way you want it.</p>
+            <p className="lead">No ads, no tracking, no one else&apos;s servers. Just your library, the way you want it.</p>
           </div>
           <div className="grid">
             {FEATURES.map((f) => (

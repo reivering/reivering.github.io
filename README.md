@@ -8,6 +8,5 @@ bun run dev     # http://localhost:3000
 bun run build   # static site in out/
 ```
 
-Host `out/` anywhere: Vercel, Netlify, Cloudflare Pages or any web server.
+Every push to `main` deploys to https://reivering.github.io via `.github/workflows/deploy.yml`. The `out/` folder also works on any other host.
 
-Before going live, set `siteUrl` in `app/layout.tsx` to your domain so link previews work.

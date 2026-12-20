@@ -6,17 +6,17 @@ const dmSans = DM_Sans({ subsets: ["latin"], weight: ["400", "500", "600"], vari
 const hostGrotesk = Host_Grotesk({ subsets: ["latin"], weight: ["400", "500", "600"], variable: "--font-host-grotesk" });
 const fragmentMono = Fragment_Mono({ subsets: ["latin"], weight: "400", variable: "--font-fragment-mono" });
 
-// shortcut: hard-coded site URL for link previews; change it to your domain once the site is hosted.
-const siteUrl = "https://grom.example.com";
+// Absolute URL for link previews (og:image). Change it if the site moves to its own domain.
+const siteUrl = "https://reivering.github.io";
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
   title: "Grom · Your music. Your server.",
-  description: "Fast, OLED-black, self-hosted music streaming for Windows, Mac, Linux, Android and iPhone.",
+  description: "A fast, OLED-black music player you host yourself. For Windows, Mac, Linux, Android and iPhone.",
   icons: { icon: "/icon.svg" },
   openGraph: {
     title: "Grom · Your music. Your server.",
-    description: "Fast, OLED-black, self-hosted music streaming. Open source.",
+    description: "A fast, OLED-black music player you host yourself. Open source.",
     images: ["/og.png"],
   },
   twitter: { card: "summary_large_image" },
