@@ -194,6 +194,11 @@ export default function Home() {
           <span>Open source · Apache 2.0 · © 2026 Grom</span>
           <a href={REPO}>GitHub</a>
         </div>
+        <p className="wrap disclaimer">
+          Grom is independent open-source software for running your own music server. It hosts no music and runs no
+          service, and is not affiliated with or endorsed by any streaming service. You&apos;re responsible for using it
+          in line with the laws and terms that apply where you live.
+        </p>
       </footer>
     </>
   );

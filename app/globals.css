@@ -122,6 +122,7 @@
   footer { margin-top: 80px; border-top: 1px solid var(--border-subtle); }
   footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding-top: 24px; padding-bottom: 32px; font-size: 13px; color: var(--desc); flex-wrap: wrap; }
   footer a:hover { color: #fff; }
+  .disclaimer { margin: -8px auto 0; padding-bottom: 32px; font-size: 12px; line-height: 1.6; color: hsla(0,0%,100%,.35); max-width: 1120px; }
 
   /* reveal on scroll: blur + fade in */
   .js .r { opacity: 0; filter: blur(8px); transform: translateY(16px); transition: opacity .9s cubic-bezier(.2,.8,.2,1), filter .9s cubic-bezier(.2,.8,.2,1), transform .9s cubic-bezier(.2,.8,.2,1); }
